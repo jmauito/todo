@@ -1,0 +1,12 @@
+# Variables de entorno con secretos
+.env
+
+# Dependencias
+frontend/node_modules/
+backend/node_modules/
+
+# Build del frontend
+frontend/dist/
+
+# Logs
+*.log

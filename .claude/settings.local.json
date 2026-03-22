@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude mcp:*)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_snapshot",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_click",
+      "mcp__playwright__browser_fill_form",
+      "mcp__playwright__browser_type",
+      "mcp__playwright__browser_drag",
+      "Bash(npm install:*)",
+      "Bash(npx vitest:*)",
+      "Bash(./node_modules/.bin/vitest run:*)",
+      "Bash(grep -E \"^vitest$\")",
+      "Bash(npm list:*)",
+      "Bash(echo $NODE_ENV)",
+      "Bash(node node_modules/vitest/vitest.mjs run)",
+      "Bash(npm config:*)",
+      "Bash(grep -E \"^vitest$|^@vitest\")",
+      "Bash(node_modules/.bin/vitest run:*)"
+    ]
+  }
+}
